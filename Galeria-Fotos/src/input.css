@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.links{
+    @apply bg-amber-50 rounded-full w-20 h-10 hover:scale-110 transition-all duration-300 flex items-center justify-center text-sm font-medium hover:bg-gray-500 hover:text-white;
+}
+
+.continentes{
+    @apply shadow-xl shadow-black hover:scale-105 transition-all duration-300 hover:rotate-x-1 hover:border-2 border-white;
+} 
+
+.btn-galeria{
+    @apply  text-white cursor-pointer hover:bg-gray-700 hover:rounded-full hover:p-2 p-2 transition-all ease-in-out duration-300;
+}
+
+.carruselImg{
+    @apply w-18 object-cover h-32 border rounded-[5px] border-white flex hover:scale-110 transition-all ease-in-out duration-300 hover:border-2
+}
+
+.focus{
+    @apply scale-110
+}

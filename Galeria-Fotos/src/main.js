@@ -1,0 +1,5 @@
+import "./cargarCategorias"
+import "./abrirGaleria"
+import "./cerrarGaleria"
+import "./siguienteAtras"
+import "./carrusel"

@@ -1,0 +1,22 @@
+{
+  "name": "proyectos-html-js-tcss",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx @tailwindcss/cli -i ./Galeria-Fotos/src/input.css -o ./Galeria-Fotos/src/output.css --watch",
+    "build": "rollup --watch --config"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.2"
+  },
+  "devDependencies": {
+    "@iconify/tailwind4": "^1.2.3",
+    "rollup": "^4.60.1"
+  }
+}
